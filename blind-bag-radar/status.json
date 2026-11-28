@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-11-28T20:04:57+00:00",
+ "checked_at": "2026-11-28T20:19:16+00:00",
  "shops": {
   "NHS Skate Direct (official Santa Cruz)": {
    "state": "sold_out",
@@ -448,10 +448,11 @@
    "title": ""
   },
   "Status Skateshop": {
-   "state": "not_listed",
+   "state": "unchecked",
    "price": "",
    "url": "",
-   "title": ""
+   "title": "",
+   "error": "HTTPError"
   },
   "Val Surf": {
    "state": "not_listed",
