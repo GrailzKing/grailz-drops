@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-11-28T23:40:36+00:00",
+ "checked_at": "2026-11-28T23:54:53+00:00",
  "shops": {
   "NHS Skate Direct (official Santa Cruz)": {
    "state": "sold_out",
@@ -218,7 +218,7 @@
    "price": "",
    "url": "",
    "title": "",
-   "error": "HTTPError"
+   "error": "JSONDecodeError"
   },
   "Insanity Boardshop": {
    "state": "unchecked",
@@ -244,7 +244,7 @@
    "price": "",
    "url": "",
    "title": "",
-   "error": "HTTPError"
+   "error": "JSONDecodeError"
   },
   "Sidewalk Surfer": {
    "state": "unchecked",
@@ -258,7 +258,7 @@
    "price": "",
    "url": "",
    "title": "",
-   "error": "HTTPError"
+   "error": "JSONDecodeError"
   },
   "The Block Skate Supply": {
    "state": "not_listed",
@@ -555,7 +555,7 @@
    "price": "",
    "url": "",
    "title": "",
-   "error": "TimeoutError"
+   "error": "JSONDecodeError"
   },
   "Infinity Skateshop": {
    "state": "unchecked",
@@ -847,7 +847,7 @@
    "price": "",
    "url": "",
    "title": "",
-   "error": "TimeoutError"
+   "error": "JSONDecodeError"
   },
   "Surfside Sports": {
    "state": "unchecked",
@@ -889,7 +889,7 @@
    "price": "",
    "url": "",
    "title": "",
-   "error": "TimeoutError"
+   "error": "HTTPError"
   },
   "Asylum Skate": {
    "state": "unchecked",
@@ -1148,7 +1148,7 @@
    "price": "",
    "url": "",
    "title": "",
-   "error": "HTTPError"
+   "error": "JSONDecodeError"
   },
   "Deckadence": {
    "state": "unchecked",
