@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-11-29T07:33:51+00:00",
+ "checked_at": "2026-11-29T07:48:18+00:00",
  "shops": {
   "NHS Skate Direct (official Santa Cruz)": {
    "state": "sold_out",
@@ -1183,7 +1183,7 @@
    "price": "",
    "url": "",
    "title": "",
-   "error": "URLError"
+   "error": "HTTPError"
   },
   "Rukus": {
    "state": "unchecked",
