@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-01T09:41:55+00:00",
+ "checked_at": "2026-12-01T09:56:19+00:00",
  "shops": {
   "NHS Skate Direct (official Santa Cruz)": {
    "state": "sold_out",
@@ -815,7 +815,7 @@
    "price": "",
    "url": "",
    "title": "",
-   "error": "URLError"
+   "error": "HTTPError"
   },
   "Slappy's Garage": {
    "state": "unchecked",
