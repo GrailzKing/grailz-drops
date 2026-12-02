@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-02T10:02:11+00:00",
+ "checked_at": "2026-12-02T10:16:21+00:00",
  "shops": {
   "NHS Skate Direct (official Santa Cruz)": {
    "state": "sold_out",
@@ -891,7 +891,7 @@
    "price": "",
    "url": "",
    "title": "",
-   "error": "TimeoutError"
+   "error": "HTTPError"
   },
   "CB Supply Co": {
    "state": "unchecked",
