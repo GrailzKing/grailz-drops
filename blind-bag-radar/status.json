@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-02T03:50:52+00:00",
+ "checked_at": "2026-12-02T04:05:09+00:00",
  "shops": {
   "NHS Skate Direct (official Santa Cruz)": {
    "state": "sold_out",
@@ -805,10 +805,11 @@
    "title": ""
   },
   "Rose Street Skateshop": {
-   "state": "not_listed",
+   "state": "unchecked",
    "price": "",
    "url": "",
-   "title": ""
+   "title": "",
+   "error": "HTTPError"
   },
   "Sideroom Skateshop": {
    "state": "unchecked",
@@ -892,7 +893,7 @@
    "price": "",
    "url": "",
    "title": "",
-   "error": "HTTPError"
+   "error": "TimeoutError"
   },
   "CB Supply Co": {
    "state": "unchecked",
