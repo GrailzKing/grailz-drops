@@ -1,7 +1,7 @@
 {
   "month": "December 2026",
   "month_key": "2026-12",
-  "updated": "2026-12-02T06:22:37Z",
+  "updated": "2026-12-02T06:25:00Z",
   "drops": [
     {
       "cat": "DISNEY PINS",
@@ -210,6 +210,18 @@
       "url1": "https://disneypinsblog.com",
       "url2": "https://wdwnt.com",
       "time": "09:00"
+    },
+    {
+      "cat": "VINYL & MUSIC",
+      "date": "12-8",
+      "month": 12,
+      "day": 8,
+      "tbd": false,
+      "name": "orchid-nitrous-synthesizer-don-toliver-x-kevin-parker",
+      "url1": "https://us.telepathicinstruments.com",
+      "url2": "https://www.thatericalper.com/2026/12/01/don-toliver-and-tame-impalas-kevin-parker-turn-a-studio-collaboration-into-the-limited-edition-orchid-nitrous-synthesizer/",
+      "time": "00:00",
+      "price": "$699.00"
     },
     {
       "cat": "TOPPS",
@@ -583,5 +595,5 @@
       "time": "12:00"
     }
   ],
-  "drop_count": 51
+  "drop_count": 52
 }
