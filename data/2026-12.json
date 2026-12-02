@@ -1,7 +1,7 @@
 {
   "month": "December 2026",
   "month_key": "2026-12",
-  "updated": "2026-12-02T06:20:33Z",
+  "updated": "2026-12-02T06:22:37Z",
   "drops": [
     {
       "cat": "DISNEY PINS",
@@ -90,10 +90,10 @@
       "month": 12,
       "day": 3,
       "tbd": false,
-      "name": "topps-merlin-uefa-club-competitions-2025-26",
+      "name": "topps-official-team-sets-2026",
       "url1": "https://www.topps.com/release-calendar",
       "url2": "https://www.beckett.com/news/sports-card-release-calendar-dates/",
-      "time": "12:00",
+      "time": "11:00",
       "price": ""
     },
     {
@@ -165,6 +165,42 @@
       "time": "10:00"
     },
     {
+      "cat": "TOPPS",
+      "date": "12-7",
+      "month": 12,
+      "day": 7,
+      "tbd": false,
+      "name": "2026-topps-museum-collection-world-baseball-classic",
+      "url1": "https://www.topps.com/release-calendar",
+      "url2": "https://www.beckett.com/news/sports-card-release-calendar-dates/",
+      "time": "11:00",
+      "price": ""
+    },
+    {
+      "cat": "TOPPS",
+      "date": "12-7",
+      "month": 12,
+      "day": 7,
+      "tbd": false,
+      "name": "topps-official-club-collector-tins-2026",
+      "url1": "https://www.topps.com/release-calendar",
+      "url2": "https://www.beckett.com/news/sports-card-release-calendar-dates/",
+      "time": "11:00",
+      "price": ""
+    },
+    {
+      "cat": "TOPPS",
+      "date": "12-7",
+      "month": 12,
+      "day": 7,
+      "tbd": false,
+      "name": "2026-topps-t205-baseball",
+      "url1": "https://www.topps.com/release-calendar",
+      "url2": "https://www.beckett.com/news/sports-card-release-calendar-dates/",
+      "time": "11:00",
+      "price": ""
+    },
+    {
       "cat": "DISNEY PINS",
       "date": "12-8",
       "month": 12,
@@ -174,6 +210,30 @@
       "url1": "https://disneypinsblog.com",
       "url2": "https://wdwnt.com",
       "time": "09:00"
+    },
+    {
+      "cat": "TOPPS",
+      "date": "12-9",
+      "month": 12,
+      "day": 9,
+      "tbd": false,
+      "name": "2026-topps-chrome-update-series-baseball",
+      "url1": "https://www.topps.com/release-calendar",
+      "url2": "https://www.beckett.com/news/sports-card-release-calendar-dates/",
+      "time": "11:00",
+      "price": ""
+    },
+    {
+      "cat": "TOPPS",
+      "date": "12-10",
+      "month": 12,
+      "day": 10,
+      "tbd": false,
+      "name": "topps-merlin-uefa-club-competitions-2025-26",
+      "url1": "https://www.topps.com/release-calendar",
+      "url2": "https://www.beckett.com/news/sports-card-release-calendar-dates/",
+      "time": "12:00",
+      "price": ""
     },
     {
       "cat": "POKEMON TCG",
@@ -198,6 +258,30 @@
       "time": "11:00"
     },
     {
+      "cat": "TOPPS",
+      "date": "12-10",
+      "month": 12,
+      "day": 10,
+      "tbd": false,
+      "name": "2026-topps-carbon-formula-1",
+      "url1": "https://www.topps.com/release-calendar",
+      "url2": "https://www.beckett.com/news/sports-card-release-calendar-dates/",
+      "time": "11:00",
+      "price": ""
+    },
+    {
+      "cat": "TOPPS",
+      "date": "12-10",
+      "month": 12,
+      "day": 10,
+      "tbd": false,
+      "name": "2026-27-topps-hoops-basketball",
+      "url1": "https://www.topps.com/release-calendar",
+      "url2": "https://www.beckett.com/news/sports-card-release-calendar-dates/",
+      "time": "11:00",
+      "price": ""
+    },
+    {
       "cat": "VINYL & MUSIC",
       "date": "12-11",
       "month": 12,
@@ -220,6 +304,18 @@
       "time": "10:00"
     },
     {
+      "cat": "TOPPS",
+      "date": "12-14",
+      "month": 12,
+      "day": 14,
+      "tbd": false,
+      "name": "2026-topps-stadium-club-baseball",
+      "url1": "https://www.topps.com/release-calendar",
+      "url2": "https://www.beckett.com/news/sports-card-release-calendar-dates/",
+      "time": "11:00",
+      "price": ""
+    },
+    {
       "cat": "DISNEY PINS",
       "date": "12-15",
       "month": 12,
@@ -229,6 +325,18 @@
       "url1": "https://disneypinsblog.com",
       "url2": "https://wdwnt.com",
       "time": "09:00"
+    },
+    {
+      "cat": "TOPPS",
+      "date": "12-15",
+      "month": 12,
+      "day": 15,
+      "tbd": false,
+      "name": "2026-bowman-draft-baseball",
+      "url1": "https://www.topps.com/release-calendar",
+      "url2": "https://www.beckett.com/news/sports-card-release-calendar-dates/",
+      "time": "11:00",
+      "price": ""
     },
     {
       "cat": "TOPPS",
@@ -464,17 +572,6 @@
       "time": "12:00"
     },
     {
-      "cat": "TOPPS",
-      "date": "12-TBD",
-      "month": 12,
-      "day": null,
-      "tbd": true,
-      "name": "topps-2026-12-new-release",
-      "url1": "https://www.topps.com/release-calendar",
-      "url2": "https://www.beckett.com/news/sports-card-release-calendar-dates/",
-      "time": "12:00"
-    },
-    {
       "cat": "US MINT",
       "date": "12-TBD",
       "month": 12,
@@ -486,5 +583,5 @@
       "time": "12:00"
     }
   ],
-  "drop_count": 43
+  "drop_count": 51
 }
