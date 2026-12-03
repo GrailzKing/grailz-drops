@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-03T15:13:13+00:00",
+ "checked_at": "2026-12-03T15:27:30+00:00",
  "shops": {
   "NHS Skate Direct (official Santa Cruz)": {
    "state": "sold_out",
@@ -572,10 +572,11 @@
    "error": "HTTPError"
   },
   "NJ Skateshop": {
-   "state": "not_listed",
+   "state": "unchecked",
    "price": "",
    "url": "",
-   "title": ""
+   "title": "",
+   "error": "URLError"
   },
   "Pro Skateboard Shop": {
    "state": "not_listed",
@@ -625,7 +626,7 @@
    "price": "",
    "url": "",
    "title": "",
-   "error": "HTTPError"
+   "error": "JSONDecodeError"
   },
   "Commonwealth": {
    "state": "unchecked",
@@ -1261,11 +1262,10 @@
    "error": "HTTPError"
   },
   "Cal Surf": {
-   "state": "unchecked",
+   "state": "not_listed",
    "price": "",
    "url": "",
-   "title": "",
-   "error": "URLError"
+   "title": ""
   },
   "Northside Boards": {
    "state": "unchecked",
