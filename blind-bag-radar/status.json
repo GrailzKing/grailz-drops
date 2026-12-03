@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-03T06:24:20+00:00",
+ "checked_at": "2026-12-03T06:38:28+00:00",
  "shops": {
   "NHS Skate Direct (official Santa Cruz)": {
    "state": "sold_out",
@@ -915,10 +915,10 @@
    "error": "JSONDecodeError"
   },
   "Furnace Skate": {
-   "state": "not_listed",
-   "price": "",
-   "url": "",
-   "title": ""
+   "state": "sold_out",
+   "price": "$140.00",
+   "url": "https://www.furnaceskate.com/products/pokemon-tcg-x-santa-cruz-blind-bag-deck",
+   "title": "Pokemon TCG x Santa Cruz Blind Bag Deck"
   },
   "Grandeur Skate": {
    "state": "unchecked",
