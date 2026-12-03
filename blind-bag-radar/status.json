@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-03T14:58:57+00:00",
+ "checked_at": "2026-12-03T15:13:13+00:00",
  "shops": {
   "NHS Skate Direct (official Santa Cruz)": {
    "state": "sold_out",
@@ -625,7 +625,7 @@
    "price": "",
    "url": "",
    "title": "",
-   "error": "JSONDecodeError"
+   "error": "HTTPError"
   },
   "Commonwealth": {
    "state": "unchecked",
@@ -1261,10 +1261,11 @@
    "error": "HTTPError"
   },
   "Cal Surf": {
-   "state": "not_listed",
+   "state": "unchecked",
    "price": "",
    "url": "",
-   "title": ""
+   "title": "",
+   "error": "URLError"
   },
   "Northside Boards": {
    "state": "unchecked",
