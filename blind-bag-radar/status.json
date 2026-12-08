@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-08T03:55:52+00:00",
+ "checked_at": "2026-12-08T04:10:08+00:00",
  "shops": {
   "NHS Skate Direct (official Santa Cruz)": {
    "state": "sold_out",
@@ -472,10 +472,10 @@
    "title": ""
   },
   "Kinetic Skateboarding": {
-   "state": "not_listed",
-   "price": "",
-   "url": "",
-   "title": ""
+   "state": "sold_out",
+   "price": "$169.95",
+   "url": "https://kineticskateboarding.com/products/santa-cruz-x-pokemon-tcg-blind-bag-8-0",
+   "title": "Santa Cruz x Pokémon TCG Blind Bag (8.0\")"
   },
   "Stratosphere Skateboards": {
    "state": "not_listed",
@@ -642,18 +642,16 @@
    "error": "HTTPError"
   },
   "Blue and Gold": {
-   "state": "unchecked",
+   "state": "not_listed",
    "price": "",
    "url": "",
-   "title": "",
-   "error": "HTTPError"
+   "title": ""
   },
   "Faith Skate Supply": {
-   "state": "unchecked",
+   "state": "not_listed",
    "price": "",
    "url": "",
-   "title": "",
-   "error": "HTTPError"
+   "title": ""
   },
   "Funwheels": {
    "state": "unchecked",
