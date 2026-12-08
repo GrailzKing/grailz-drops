@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-08T19:10:40+00:00",
+ "checked_at": "2026-12-08T19:24:57+00:00",
  "shops": {
   "NHS Skate Direct (official Santa Cruz)": {
    "state": "sold_out",
@@ -413,7 +413,7 @@
    "price": "",
    "url": "",
    "title": "",
-   "error": "TimeoutError"
+   "error": "JSONDecodeError"
   },
   "Pawnshop Skate": {
    "state": "not_listed",
@@ -625,7 +625,7 @@
    "price": "",
    "url": "",
    "title": "",
-   "error": "HTTPError"
+   "error": "JSONDecodeError"
   },
   "Commonwealth": {
    "state": "unchecked",
@@ -915,10 +915,11 @@
    "error": "JSONDecodeError"
   },
   "Furnace Skate": {
-   "state": "sold_out",
-   "price": "$140.00",
-   "url": "https://www.furnaceskate.com/products/pokemon-tcg-x-santa-cruz-blind-bag-deck",
-   "title": "Pokemon TCG x Santa Cruz Blind Bag Deck"
+   "state": "unchecked",
+   "price": "",
+   "url": "",
+   "title": "",
+   "error": "HTTPError"
   },
   "Grandeur Skate": {
    "state": "unchecked",
@@ -970,10 +971,11 @@
    "error": "URLError"
   },
   "Transport Skateshop": {
-   "state": "not_listed",
+   "state": "unchecked",
    "price": "",
    "url": "",
-   "title": ""
+   "title": "",
+   "error": "HTTPError"
   },
   "BC Surf & Sport": {
    "state": "unchecked",
