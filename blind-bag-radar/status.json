@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-08T22:45:09+00:00",
+ "checked_at": "2026-12-08T22:59:25+00:00",
  "shops": {
   "NHS Skate Direct (official Santa Cruz)": {
    "state": "sold_out",
@@ -65,7 +65,7 @@
    "title": ""
   },
   "Humidity": {
-   "state": "in_stock",
+   "state": "sold_out",
    "price": "$125.00",
    "url": "https://humiditynola.com/products/pokemon-tcg-blind-bag-8-0in-x-31-6in-santa-cruz-deck",
    "title": "Pokémon TCG Blind Bag 8.0in x 31.6in Santa Cruz Deck"
@@ -839,10 +839,11 @@
    "error": "HTTPError"
   },
   "Unmodern Skateshop": {
-   "state": "in_stock",
-   "price": "$349.99",
-   "url": "https://unmodernskateshop.com/products/nhs-pokemon-tcg-blind-bag-santa-cruz-decks",
-   "title": "SANTA CRUZ X POKÉMON | TCG Blind BAG Deck"
+   "state": "unchecked",
+   "price": "",
+   "url": "",
+   "title": "",
+   "error": "HTTPError"
   },
   "Vault Boardshop": {
    "state": "unchecked",
