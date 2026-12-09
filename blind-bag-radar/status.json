@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-09T19:00:45+00:00",
+ "checked_at": "2026-12-09T19:15:04+00:00",
  "shops": {
   "NHS Skate Direct (official Santa Cruz)": {
    "state": "sold_out",
@@ -933,7 +933,7 @@
    "price": "",
    "url": "",
    "title": "",
-   "error": "URLError"
+   "error": "JSONDecodeError"
   },
   "Furnace Skate": {
    "state": "unchecked",
