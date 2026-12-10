@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-10T17:54:10+00:00",
+ "checked_at": "2026-12-10T18:08:28+00:00",
  "shops": {
   "NHS Skate Direct (official Santa Cruz)": {
    "state": "sold_out",
@@ -1225,7 +1225,7 @@
    "price": "",
    "url": "",
    "title": "",
-   "error": "TimeoutError"
+   "error": "HTTPError"
   },
   "Mocean": {
    "state": "unchecked",
