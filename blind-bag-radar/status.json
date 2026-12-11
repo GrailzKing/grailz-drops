@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-11T05:06:45+00:00",
+ "checked_at": "2026-12-11T05:21:02+00:00",
  "shops": {
   "NHS Skate Direct (official Santa Cruz)": {
    "state": "sold_out",
@@ -749,11 +749,10 @@
    "title": ""
   },
   "Lowkey Skateshop": {
-   "state": "unchecked",
+   "state": "not_listed",
    "price": "",
    "url": "",
-   "title": "",
-   "error": "HTTPError"
+   "title": ""
   },
   "Marriage Skateshop": {
    "state": "unchecked",
