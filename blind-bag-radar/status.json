@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-11T21:22:33+00:00",
+ "checked_at": "2026-12-11T21:37:18+00:00",
  "shops": {
   "NHS Skate Direct (official Santa Cruz)": {
    "state": "unchecked",
@@ -454,7 +454,7 @@
    "price": "",
    "url": "",
    "title": "",
-   "error": "URLError"
+   "error": "JSONDecodeError"
   },
   "Pawnshop Skate": {
    "state": "unchecked",
@@ -622,7 +622,7 @@
    "price": "",
    "url": "",
    "title": "",
-   "error": "URLError"
+   "error": "HTTPError"
   },
   "Boardparadise": {
    "state": "unchecked",
