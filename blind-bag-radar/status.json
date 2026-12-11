@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-11T17:31:32+00:00",
+ "checked_at": "2026-12-11T17:45:58+00:00",
  "shops": {
   "NHS Skate Direct (official Santa Cruz)": {
    "state": "sold_out",
@@ -572,17 +572,17 @@
    "error": "HTTPError"
   },
   "NJ Skateshop": {
-   "state": "not_listed",
-   "price": "",
-   "url": "",
-   "title": ""
-  },
-  "Pro Skateboard Shop": {
    "state": "unchecked",
    "price": "",
    "url": "",
    "title": "",
    "error": "HTTPError"
+  },
+  "Pro Skateboard Shop": {
+   "state": "not_listed",
+   "price": "",
+   "url": "",
+   "title": ""
   },
   "Krudco": {
    "state": "unchecked",
