@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-11T22:48:10+00:00",
+ "checked_at": "2026-12-11T23:02:25+00:00",
  "shops": {
   "NHS Skate Direct (official Santa Cruz)": {
    "state": "unchecked",
@@ -615,7 +615,7 @@
    "price": "",
    "url": "",
    "title": "",
-   "error": "JSONDecodeError"
+   "error": "TimeoutError"
   },
   "Infinity Skateshop": {
    "state": "unchecked",
