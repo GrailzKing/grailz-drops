@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-13T18:24:28+00:00",
+ "checked_at": "2026-12-13T18:38:44+00:00",
  "shops": {
   "NHS Skate Direct (official Santa Cruz)": {
    "state": "sold_out",
@@ -755,11 +755,10 @@
    "title": ""
   },
   "Marriage Skateshop": {
-   "state": "unchecked",
+   "state": "not_listed",
    "price": "",
    "url": "",
-   "title": "",
-   "error": "HTTPError"
+   "title": ""
   },
   "Midnite Theories": {
    "state": "unchecked",
