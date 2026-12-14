@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-14T16:21:12+00:00",
+ "checked_at": "2026-12-14T16:35:30+00:00",
  "shops": {
   "NHS Skate Direct (official Santa Cruz)": {
    "state": "sold_out",
@@ -762,10 +762,11 @@
    "error": "HTTPError"
   },
   "Midnite Theories": {
-   "state": "not_listed",
+   "state": "unchecked",
    "price": "",
    "url": "",
-   "title": ""
+   "title": "",
+   "error": "HTTPError"
   },
   "Overload": {
    "state": "unchecked",
