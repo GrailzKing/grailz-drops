@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-15T13:34:35+00:00",
+ "checked_at": "2026-12-15T13:48:51+00:00",
  "shops": {
   "NHS Skate Direct (official Santa Cruz)": {
    "state": "sold_out",
@@ -609,17 +609,17 @@
    "title": ""
   },
   "Proper Skate Shop": {
-   "state": "not_listed",
-   "price": "",
-   "url": "",
-   "title": ""
-  },
-  "Holistic Skate Shop": {
    "state": "unchecked",
    "price": "",
    "url": "",
    "title": "",
    "error": "HTTPError"
+  },
+  "Holistic Skate Shop": {
+   "state": "not_listed",
+   "price": "",
+   "url": "",
+   "title": ""
   },
   "Salty Peaks": {
    "state": "unchecked",
