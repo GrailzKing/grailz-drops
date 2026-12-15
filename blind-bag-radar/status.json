@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-15T03:47:28+00:00",
+ "checked_at": "2026-12-15T04:01:45+00:00",
  "shops": {
   "NHS Skate Direct (official Santa Cruz)": {
    "state": "sold_out",
@@ -251,7 +251,7 @@
    "price": "",
    "url": "",
    "title": "",
-   "error": "URLError"
+   "error": "HTTPError"
   },
   "Faces Skateshop": {
    "state": "unchecked",
@@ -660,7 +660,7 @@
    "price": "",
    "url": "",
    "title": "",
-   "error": "URLError"
+   "error": "HTTPError"
   },
   "Reset Mercantile": {
    "state": "unchecked",
@@ -919,7 +919,7 @@
    "price": "",
    "url": "",
    "title": "",
-   "error": "URLError"
+   "error": "HTTPError"
   },
   "Crooks Skate Shop": {
    "state": "unchecked",
@@ -1122,7 +1122,7 @@
    "price": "",
    "url": "",
    "title": "",
-   "error": "URLError"
+   "error": "HTTPError"
   },
   "Parkside Skate Shop": {
    "state": "unchecked",
