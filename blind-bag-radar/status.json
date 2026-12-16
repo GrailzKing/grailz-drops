@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-16T22:14:03+00:00",
+ "checked_at": "2026-12-16T22:28:20+00:00",
  "shops": {
   "NHS Skate Direct (official Santa Cruz)": {
    "state": "sold_out",
@@ -1056,10 +1056,10 @@
    "title": ""
   },
   "Anchors Skate Shop": {
-   "state": "not_listed",
-   "price": "",
-   "url": "",
-   "title": ""
+   "state": "in_stock",
+   "price": "$154.95",
+   "url": "https://anchorsskateshop.com/products/santa-cruz-x-pokemon-tcg-blind-bag-deck",
+   "title": "Santa Cruz X Pokémon TCG Blind Bag Deck"
   },
   "Necessary Skate Co": {
    "state": "unchecked",
