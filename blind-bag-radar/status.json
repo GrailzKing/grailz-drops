@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-16T17:56:41+00:00",
+ "checked_at": "2026-12-16T18:10:57+00:00",
  "shops": {
   "NHS Skate Direct (official Santa Cruz)": {
    "state": "sold_out",
@@ -178,10 +178,11 @@
    "title": ""
   },
   "Bluetile": {
-   "state": "not_listed",
+   "state": "unchecked",
    "price": "",
    "url": "",
-   "title": ""
+   "title": "",
+   "error": "HTTPError"
   },
   "Atlas": {
    "state": "sold_out",
