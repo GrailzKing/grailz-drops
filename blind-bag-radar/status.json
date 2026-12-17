@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-17T23:02:11+00:00",
+ "checked_at": "2026-12-17T23:16:28+00:00",
  "shops": {
   "NHS Skate Direct (official Santa Cruz)": {
    "state": "sold_out",
@@ -422,11 +422,10 @@
    "title": ""
   },
   "Prodigy Skateshop": {
-   "state": "unchecked",
+   "state": "not_listed",
    "price": "",
    "url": "",
-   "title": "",
-   "error": "TimeoutError"
+   "title": ""
   },
   "Ray's Boardshop": {
    "state": "unchecked",
@@ -764,10 +763,11 @@
    "error": "HTTPError"
   },
   "Midnite Theories": {
-   "state": "not_listed",
+   "state": "unchecked",
    "price": "",
    "url": "",
-   "title": ""
+   "title": "",
+   "error": "HTTPError"
   },
   "Overload": {
    "state": "unchecked",
