@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-18T06:39:34+00:00",
+ "checked_at": "2026-12-18T06:53:51+00:00",
  "shops": {
   "NHS Skate Direct (official Santa Cruz)": {
    "state": "sold_out",
@@ -750,10 +750,11 @@
    "error": "HTTPError"
   },
   "Kingswell": {
-   "state": "not_listed",
+   "state": "unchecked",
    "price": "",
    "url": "",
-   "title": ""
+   "title": "",
+   "error": "HTTPError"
   },
   "Lowkey Skateshop": {
    "state": "unchecked",
