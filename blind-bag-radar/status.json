@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-18T22:25:09+00:00",
+ "checked_at": "2026-12-18T22:39:26+00:00",
  "shops": {
   "NHS Skate Direct (official Santa Cruz)": {
    "state": "sold_out",
@@ -472,10 +472,10 @@
    "title": ""
   },
   "Kinetic Skateboarding": {
-   "state": "sold_out",
-   "price": "$169.95",
-   "url": "https://kineticskateboarding.com/products/santa-cruz-x-pokemon-tcg-blind-bag-8-0",
-   "title": "Santa Cruz x Pokémon TCG Blind Bag (8.0\")"
+   "state": "not_listed",
+   "price": "",
+   "url": "",
+   "title": ""
   },
   "Stratosphere Skateboards": {
    "state": "not_listed",
@@ -533,11 +533,10 @@
    "title": ""
   },
   "Exodus Ride Shop": {
-   "state": "unchecked",
+   "state": "not_listed",
    "price": "",
    "url": "",
-   "title": "",
-   "error": "HTTPError"
+   "title": ""
   },
   "3rd Lair": {
    "state": "not_listed",
@@ -546,11 +545,10 @@
    "title": ""
   },
   "Familia": {
-   "state": "unchecked",
+   "state": "not_listed",
    "price": "",
    "url": "",
-   "title": "",
-   "error": "HTTPError"
+   "title": ""
   },
   "Escapist Skateboarding": {
    "state": "unchecked",
